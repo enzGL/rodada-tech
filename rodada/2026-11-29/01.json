@@ -1,0 +1,67 @@
+{
+  "edicao": 1,
+  "data": "2026-11-29",
+  "horario": "12:00",
+  "versao_modelo": 4,
+  "formato": "3:4",
+  "editoria": "Inteligência artificial",
+  "fonte": "Startups, com dados da CNBC e da Visa",
+  "fonte_url": "https://startups.com.br/negocios/inteligencia-artificial/na-black-friday-dos-agentes-ia-e-barrada-nas-lojas-e-frustra-clientes/",
+  "fotos": [
+    {
+      "commons": "File:Mark Zuckerberg F8 2019 Keynote (32830578717) (cropped).jpg",
+      "credito": "Anthony Quintano/Wikimedia Commons (CC BY 2.0)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Mark_Zuckerberg_F8_2019_Keynote_%2832830578717%29_%28cropped%29.jpg/1920px-Mark_Zuckerberg_F8_2019_Keynote_%2832830578717%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "01/foto-1.jpg"
+    },
+    {
+      "print": "https://startups.com.br/negocios/inteligencia-artificial/na-black-friday-dos-agentes-ia-e-barrada-nas-lojas-e-frustra-clientes/",
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 400,
+      "seletor": "article > div:nth-of-type(3) > div:nth-of-type(2) > p:nth-of-type(3)",
+      "arquivo": "01/foto-2.jpg"
+    },
+    {
+      "print": "https://startups.com.br/negocios/inteligencia-artificial/na-black-friday-dos-agentes-ia-e-barrada-nas-lojas-e-frustra-clientes/",
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 400,
+      "seletor": "p.wp-block-paragraph:nth-of-type(4)",
+      "arquivo": "01/foto-3.jpg"
+    }
+  ],
+  "capa": {
+    "manchete": "Agentes de IA erram *43% das compras* em teste da Visa, e mais da metade das falhas é produto errado",
+    "foto": 1,
+    "posicao": "center 25%"
+  },
+  "slides": [
+    {
+      "foto": 2,
+      "encaixe": "moldura",
+      "texto": "Num estudo da Visa com 22 modelos de 12 laboratórios, os agentes falharam em cerca de *43% das tarefas de compra*."
+    },
+    {
+      "foto": 1,
+      "encaixe": "cheia",
+      "posicao": "center 25%",
+      "texto": "Em mais da metade dessas falhas, o agente *comprou algo diferente do pedido*.\n\nMesmo assim, Mark Zuckerberg diz que 1 em cada 4 usuários do Muse, agente da Meta, já compra por ele."
+    },
+    {
+      "foto": 3,
+      "encaixe": "moldura",
+      "texto": "Walmart e Sephora abriram o site aos agentes. Amazon, eBay e Kohl's limitam ou bloqueiam. A Amazon processou a Perplexity por causa do Comet."
+    }
+  ],
+  "legenda": "Agentes de IA erram 43% das compras em teste da Visa, e mais da metade das falhas é produto errado\n\nNa Black Friday, OpenAI, Meta, Google e outras empresas prometem agentes que pesquisam e compram por você. Mas boa parte do varejo ainda barra esses agentes, segundo levantamento da CNBC reproduzido pelo Startups.\n\nO retrato por loja: Walmart e Sephora abriram o site aos agentes. Coach e Gap deixam navegar, mas não finalizar a compra. Amazon, eBay, United Airlines e Kohl's limitam ou bloqueiam. A Amazon bloqueou o Muse, agente da Meta, em setembro, e no ano passado processou a Perplexity por causa do Comet.\n\nOlha o detalhe: num estudo da Visa com 22 modelos de 12 laboratórios de IA, os agentes falharam em cerca de 43% das tarefas de compra, e em mais da metade das falhas compraram um produto diferente do pedido. A Bain & Co. estima que compras feitas por agentes são 0,4% das transações do e-commerce global (0,2% do valor). Mark Zuckerberg disse que cerca de um quarto dos 10 milhões de usuários do Muse compra online pelo agente, com ticket médio de US$ 200.\n\nPra quem constrói: quem vende online precisa decidir agora se libera, limita ou bloqueia agentes, e quem constrói agentes precisa resolver confirmação de compra e responsabilidade por erro, que ainda não têm regra clara.\n\nSua loja deixaria um agente de IA comprar sozinho? Comenta aí.\n\nSiga @rodada.tech para a rodada diária de IA, startups e tecnologia.\n\nFonte: Startups (27/11/2026), com dados da CNBC, Visa e Bain & Co.\nFoto: Anthony Quintano/Wikimedia Commons (CC BY 2.0); print: Reprodução/Startups\n\n#inteligenciaartificial #agentesdeia #ecommerce #blackfriday #varejo #visa #startups #tecnologia #pagamentos #amazon",
+  "checagem": {
+    "verdadeira": "Startups 27/11/2026 (https://startups.com.br/negocios/inteligencia-artificial/na-black-friday-dos-agentes-ia-e-barrada-nas-lojas-e-frustra-clientes/): levantamento CNBC, Visa 22 modelos/12 laboratórios ~43% de falha, Bain 0,4%. Segunda fonte independente (FourWeekMBA, resumo do estudo da Visa): 42,8% de falha e 54% das falhas ainda compraram. Documento da Visa (corporate.visa.com) não pôde ser aberto pela rede do ambiente.",
+    "numero_central_conferido": true,
+    "relevancia": 7
+  },
+  "reel": {
+    "horario": "19:00",
+    "trial": true
+  }
+}
