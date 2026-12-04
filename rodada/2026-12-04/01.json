@@ -1,0 +1,58 @@
+{
+  "edicao": 1,
+  "data": "2026-12-04",
+  "horario": "12:00",
+  "versao_modelo": 4,
+  "formato": "3:4",
+  "editoria": "Aquisição",
+  "fonte": "NeoFeed e Startups",
+  "fonte_url": "https://neofeed.com.br/startups/gigante-americana-compra-next-fit-e-da-saida-para-domo-vc-e-cloud9-capital/",
+  "fotos": [
+    {
+      "url": "https://neofeed.com.br/wp-content/uploads/2025/05/fundadores-da-nextfit-scaled-e1747687385391.webp",
+      "credito": "Reprodução/NeoFeed",
+      "arquivo": "01/foto-1.webp"
+    },
+    {
+      "print": "https://neofeed.com.br/startups/gigante-americana-compra-next-fit-e-da-saida-para-domo-vc-e-cloud9-capital/",
+      "credito": "Reprodução/NeoFeed",
+      "largura": 900,
+      "altura": 1000,
+      "arquivo": "01/foto-2.jpg"
+    }
+  ],
+  "capa": {
+    "manchete": "ABC Fitness, controlada pela Thoma Bravo, compra a *Next Fit*, de Criciúma, que atende 20 mil academias",
+    "foto": 1,
+    "posicao": "center 30%"
+  },
+  "slides": [
+    {
+      "foto": 2,
+      "encaixe": "moldura",
+      "texto": "A americana ABC Fitness ficou com *100% da Next Fit*, plataforma de gestão para academias fundada em 2019 em Santa Catarina. O valor não foi divulgado."
+    },
+    {
+      "foto": 1,
+      "encaixe": "cheia",
+      "posicao": "center 40%",
+      "texto": "São 20 mil clientes, 250 funcionários e margem Ebitda perto de *40%*, segundo o NeoFeed. Os fundadores seguem no comando."
+    },
+    {
+      "foto": 1,
+      "encaixe": "cheia",
+      "posicao": "center 5%",
+      "texto": "*\"Eles estão comprando porque querem ser muito agressivos na América Latina\"*, disse o CEO Douglas Waltricke ao NeoFeed."
+    }
+  ],
+  "legenda": "ABC Fitness, controlada pela Thoma Bravo, compra a Next Fit, de Criciúma, que atende 20 mil academias\n\nA ABC Fitness, empresa americana de software para academias, anunciou nesta quinta-feira (3) a compra da Next Fit, plataforma de gestão para academias e estúdios fundada em 2019 em Criciúma (SC). Segundo o NeoFeed, a americana ficou com 100% da empresa. O valor não foi divulgado.\n\nA Next Fit tem cerca de 20 mil clientes, 250 funcionários e margem Ebitda de quase 40%, de acordo com o NeoFeed. Os três fundadores (Douglas Waltricke, Guilherme Waltricke e Luiz Otávio Gava) continuam no comando e passam a responder a Paulo Akiau, presidente da ABC Latam. Cloud9 Capital, Parceiro Ventures e DOMO.VC, que investiram na startup, deixam o quadro de sócios.\n\nOlha o detalhe: a Next Fit levantou uma série A de R$ 50 milhões em maio de 2025, e a ABC tem hoje cerca de 2 mil clientes na América Latina fora do Brasil, com meta de chegar a 20 mil. \"Eles estão comprando porque querem ser muito agressivos na América Latina\", disse Douglas Waltricke ao NeoFeed.\n\nPra quem constrói: software vertical, com cliente pequeno e margem alta, vira alvo de gringa que quer entrar na região. Uma startup brasileira rentável tem mais poder de escolha na hora de vender.\n\nVocê venderia sua startup para uma gringa ou preferia seguir independente? Comenta aí.\n\nSiga @rodada.tech para a rodada diária de IA, startups e tecnologia.\n\nFonte: NeoFeed e Startups (03/12/2026)\nFoto: Reprodução/NeoFeed; prints: Reprodução/NeoFeed e Startups\n\n#startups #startupsbrasileiras #aquisicao #ma #venturecapital #saas #empreendedorismo #fitness #tecnologia #santacatarina",
+  "checagem": {
+    "verdadeira": "NeoFeed 03/12/2026 (https://neofeed.com.br/startups/gigante-americana-compra-next-fit-e-da-saida-para-domo-vc-e-cloud9-capital/): 100% da Next Fit, 20 mil clientes, 250 funcionários, Ebitda perto de 40%, citação de Douglas Waltricke. Startups 03/12/2026 (https://startups.com.br/negocios/ma/next-fit-e-adquirida-pela-abc-fitness-de-software-para-academias/): compra anunciada em 3/12, 20 mil estabelecimentos, mais de 200 funcionários, valor não divulgado, série A de R$ 50 mi em maio de 2025. Comunicado da ABC Fitness via Business Wire/Em.com.br 03/12/2026 também confirma. Nota: headcount difere (200+ vs 250); texto usa o número do NeoFeed atribuído.",
+    "numero_central_conferido": true,
+    "relevancia": 8
+  },
+  "reel": {
+    "horario": "19:00",
+    "trial": true
+  }
+}
