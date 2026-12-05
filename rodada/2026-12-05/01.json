@@ -1,0 +1,65 @@
+{
+  "edicao": 1,
+  "data": "2026-12-05",
+  "horario": "12:00",
+  "versao_modelo": 4,
+  "formato": "3:4",
+  "editoria": "Inteligência artificial",
+  "fonte": "Meta e Startups",
+  "fonte_url": "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/",
+  "fotos": [
+    {
+      "commons": "File:Mark Zuckerberg (2025).jpg",
+      "credito": "Jeff Sainlar; Social Producer and Editor, Meta/Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mark_Zuckerberg_%282025%29.jpg/1920px-Mark_Zuckerberg_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "01/foto-1.jpg"
+    },
+    {
+      "print": "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/",
+      "credito": "Reprodução/Meta",
+      "largura": 900,
+      "altura": 1000,
+      "arquivo": "01/foto-2.jpg"
+    },
+    {
+      "print": "https://startups.com.br/dados-e-agentes/muse-da-meta-chega-ao-brasil-apos-estreia-recorde-nos-eua/",
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 640,
+      "arquivo": "01/foto-3.jpg"
+    }
+  ],
+  "capa": {
+    "manchete": "Meta lança no Brasil o Muse, agente de IA que compra, reserva e age pelo WhatsApp, com *mais de 20 parceiros*",
+    "foto": 1,
+    "posicao": "center 30%"
+  },
+  "slides": [
+    {
+      "foto": 2,
+      "encaixe": "moldura",
+      "texto": "O Muse chegou ao Brasil em 3 de dezembro, em português, no iOS, no Android, no site muse.ai e no *WhatsApp*."
+    },
+    {
+      "foto": 3,
+      "encaixe": "moldura",
+      "texto": "Nos EUA, foram *10,9 milhões de downloads* em 40 dias, segundo a Sensor Tower. O ChatGPT teve 3,7 milhões no mesmo período."
+    },
+    {
+      "foto": 1,
+      "encaixe": "cheia",
+      "posicao": "center 30%",
+      "texto": "Compras e e-mails enviados só saem com aprovação do usuário. É grátis até um limite de uso, com assinatura para quem precisa de mais."
+    }
+  ],
+  "legenda": "Meta lança no Brasil o Muse, agente de IA que compra, reserva e age pelo WhatsApp\n\nO Muse, agente pessoal de IA da Meta, chegou ao Brasil em 3 de dezembro, um dos primeiros países a receber o produto fora dos EUA e do Canadá. Funciona em português, no iOS, no Android, no site muse.ai e dentro do WhatsApp. Entra com mais de 20 parceiros em compras, viagens, beleza, automotivo e entretenimento, que permitem comparar preços, acompanhar pedido, ver voo e comprar ingresso de cinema.\n\nOlha o detalhe: nos EUA, o Muse teve 10,9 milhões de downloads em 40 dias, segundo a Sensor Tower, contra 3,7 milhões do ChatGPT na mesma janela. A Apptopia estima que ele chegou a 10 milhões de downloads em 32 dias, mais rápido que Gemini e Claude. Compras e e-mails enviados exigem aprovação do usuário. É grátis até um limite de uso, com assinatura para limites maiores.\n\nPra quem constrói: o agente dentro do WhatsApp é um novo canal de distribuição no Brasil. Quem vende online vai precisar aparecer nos conectores de agentes, não só no Google.\n\nVocê usaria um agente de IA para fazer compras por você? Comenta aí.\n\nSiga @rodada.tech para a rodada diária de IA, startups e tecnologia.\n\nFonte: Meta (about.fb.com/br, 03/12/2026) e Startups (03/12/2026)\nFoto: Wikimedia Commons; prints: Reprodução/Meta e Reprodução/Startups\n\n#ia #inteligenciaartificial #meta #whatsapp #agentesdeia #muse #bigtech #tecnologia #startups #brasil",
+  "checagem": {
+    "verdadeira": "Meta Brasil (fonte primária, 03/12/2026): https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/ (lançamento, plataformas, 20+ parceiros, grátis com assinatura). Startups 03/12/2026: https://startups.com.br/dados-e-agentes/muse-da-meta-chega-ao-brasil-apos-estreia-recorde-nos-eua/ (10,9 mi downloads em 40 dias, Sensor Tower; ChatGPT 3,7 mi).",
+    "numero_central_conferido": true,
+    "relevancia": 8
+  },
+  "reel": {
+    "horario": "19:00",
+    "trial": true
+  }
+}
