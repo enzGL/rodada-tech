@@ -1,0 +1,62 @@
+{
+  "edicao": 1,
+  "data": "2026-12-11",
+  "horario": "12:00",
+  "versao_modelo": 4,
+  "formato": "3:4",
+  "editoria": "Rodada de investimento",
+  "fonte": "Exame",
+  "fonte_url": "https://exame.com/negocios/startup-que-nasceu-numa-garagem-vira-unicornio-com-aporte-de-r-709-milhoes-liderado-pela-uber/",
+  "fotos": [
+    {
+      "commons": "File:CEO of Uber Technologies Dara Khosrowshahi in New York - 2019.jpg",
+      "credito": "Presidential Office of Ukraine/Wikimedia Commons (CC BY 4.0)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/CEO_of_Uber_Technologies_Dara_Khosrowshahi_in_New_York_-_2019.jpg/1920px-CEO_of_Uber_Technologies_Dara_Khosrowshahi_in_New_York_-_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "01/foto-1.jpg"
+    },
+    {
+      "print": "https://exame.com/negocios/startup-que-nasceu-numa-garagem-vira-unicornio-com-aporte-de-r-709-milhoes-liderado-pela-uber/",
+      "seletor": "div:has(> h1)",
+      "credito": "Reprodução/Exame",
+      "largura": 900,
+      "altura": 330,
+      "arquivo": "01/foto-2.jpg"
+    },
+    {
+      "print": "https://exame.com/negocios/startup-que-nasceu-numa-garagem-vira-unicornio-com-aporte-de-r-709-milhoes-liderado-pela-uber/",
+      "rolar_ate": "A operação dá lucro desde 2024",
+      "sem_anuncio": true,
+      "credito": "Reprodução/Exame",
+      "largura": 900,
+      "altura": 1000,
+      "arquivo": "01/foto-3.jpg"
+    }
+  ],
+  "capa": {
+    "manchete": "Uber lidera rodada de US$ 125 milhões na Mottu, locadora de motos que nasceu numa garagem e agora vale *US$ 1,2 bilhão*",
+    "foto": 1,
+    "posicao": "center 25%"
+  },
+  "slides": [
+    {
+      "foto": 2,
+      "encaixe": "moldura",
+      "texto": "A Uber entrou como acionista da Mottu e fechou acordo comercial para dar a motoristas e entregadores acesso à frota de aluguel e à rede de manutenção."
+    },
+    {
+      "foto": 3,
+      "encaixe": "moldura",
+      "texto": "Zanelatto deixou o cargo de CEO, agora com Gustavo Kowalski, e segue como maior acionista individual. A operação dá *lucro desde 2024*, segundo a empresa."
+    }
+  ],
+  "legenda": "Uber lidera rodada de US$ 125 milhões na Mottu, locadora de motos que nasceu numa garagem e agora vale US$ 1,2 bilhão\n\nA Mottu virou unicórnio. A Uber liderou uma rodada de US$ 125 milhões (R$ 709 milhões) que avaliou a locadora de motos em US$ 1,2 bilhão (R$ 6,8 bilhões). Baillie Gifford e Valor Capital Group também participaram. A Uber entra como acionista e fechou um acordo comercial para facilitar o acesso de motociclistas e entregadores parceiros à frota e à rede de manutenção da Mottu.\n\nOlha o detalhe: a primeira frota ficava na garagem da casa do fundador, Rubens Zanelatto, em São Paulo. Hoje são cerca de 250 mil motos no Brasil e no México, fábrica própria em Manaus (110 mil motos por ano, em parceria com a indiana TVS) e operação com lucro desde 2024, segundo a empresa. A frota cresceu em média 78% ao ano nos últimos três anos. Zanelatto deixou o cargo de CEO, que passou a Gustavo Kowalski, e segue como maior acionista individual e presidente do conselho. A meta é passar de 1 milhão de motos só no Brasil.\n\nPra quem constrói: a Mottu cresceu resolvendo crédito e manutenção para quem trabalha de moto, não só alugando veículo. A Uber agora compra acesso a isso.\n\nVocê apostaria em uma locadora de motos para virar o próximo unicórnio? Comenta aí.\n\nSiga @rodada.tech para a rodada diária de IA, startups e tecnologia.\n\nFonte: Exame (08/12/2026)\nFoto: Presidential Office of Ukraine/Wikimedia Commons (CC BY 4.0); print: Reprodução/Exame\n\n#startups #mottu #uber #unicornio #venturecapital #investimento #empreendedorismo #brasil #fundadores #mobilidade",
+  "checagem": {
+    "verdadeira": "Exame, 08/12/2026: https://exame.com/negocios/startup-que-nasceu-numa-garagem-vira-unicornio-com-aporte-de-r-709-milhoes-liderado-pela-uber/ (US$ 125 mi, valuation US$ 1,2 bi, Uber, Baillie Gifford, Valor Capital, 250 mil motos, comunicado da operação). Confirmado por outros veículos independentes nos resultados de busca: BPMoney, Autopapo, TMC, iMasters, Investnews, StartSe, Gazeta Mercantil (mesmos US$ 125 mi e US$ 1,2 bi).",
+    "numero_central_conferido": true,
+    "relevancia": 8
+  },
+  "reel": {
+    "horario": "19:00",
+    "trial": true
+  }
+}
