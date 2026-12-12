@@ -1,0 +1,62 @@
+{
+  "edicao": 1,
+  "data": "2026-12-12",
+  "horario": "12:00",
+  "versao_modelo": 4,
+  "formato": "3:4",
+  "editoria": "Big tech",
+  "fonte": "Startups, Telesíntese e Money Times",
+  "fonte_url": "https://startups.com.br/negocios/big-techs/big-techs-pagarao-mais-impostos-no-brasil-entenda/",
+  "fotos": [
+    {
+      "commons": "File:Mark Zuckerberg 2019 (cropped).jpg",
+      "credito": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mark_Zuckerberg_2019_%28cropped%29.jpg/1920px-Mark_Zuckerberg_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "01/foto-1.jpg"
+    },
+    {
+      "print": "https://startups.com.br/negocios/big-techs/big-techs-pagarao-mais-impostos-no-brasil-entenda/",
+      "seletor": "div:has(> h1)",
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 330,
+      "arquivo": "01/foto-2.jpg"
+    },
+    {
+      "print": "https://startups.com.br/negocios/big-techs/big-techs-pagarao-mais-impostos-no-brasil-entenda/",
+      "rolar_ate": "Críticas do setor",
+      "sem_anuncio": true,
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 1000,
+      "arquivo": "01/foto-3.jpg"
+    }
+  ],
+  "capa": {
+    "manchete": "Congresso aprova a Cide-Digital: *5% sobre a receita* de big techs com operação no Brasil, e o texto vai à sanção",
+    "foto": 1,
+    "posicao": "center 25%"
+  },
+  "slides": [
+    {
+      "foto": 2,
+      "encaixe": "moldura",
+      "texto": "A Câmara aprovou por 361 votos a 122 e o texto foi à *sanção*. Vale para grupos que faturam ao menos R$ 100 milhões no país com serviços digitais."
+    },
+    {
+      "foto": 3,
+      "encaixe": "moldura",
+      "texto": "Atinge publicidade, marketplaces, lojas de apps e venda de dados. O IAB Brasil diz que *5% é mais* que os 2% a 3% cobrados na Europa."
+    }
+  ],
+  "legenda": "Congresso aprova a Cide-Digital: 5% sobre a receita de big techs com operação no Brasil, e o texto vai à sanção\n\nO Congresso concluiu na madrugada de sexta-feira (11) a votação da Cide-Digital, contribuição de 5% sobre a receita de grandes empresas de tecnologia com operação no Brasil. A Câmara aprovou o projeto por 361 votos a 122 e o texto segue para sanção do presidente Lula. A Câmara estima arrecadar cerca de R$ 29 bilhões em quatro anos.\n\nOlha o detalhe: a cobrança só vale para grupos com receita global de pelo menos 750 milhões de euros e faturamento de ao menos R$ 100 milhões no Brasil com serviços digitais. Entram publicidade digital, intermediação (marketplaces, lojas de aplicativos, redes sociais) e exploração econômica de dados. Ficam de fora telecom, serviços financeiros e de pagamento autorizados e a venda direta de produtos pelo próprio fornecedor. O IAB Brasil critica a alíquota: diz que Reino Unido, França, Itália e Espanha cobram 2% ou 3%, e teme repasse do custo a anunciantes, criadores e empresas brasileiras. O Google chamou a votação de apressada e disse que ela prejudica o ecossistema digital.\n\nPra quem constrói: quem vende anúncio, app ou serviço dentro de plataformas pode sentir o custo repassado. Vale acompanhar a sanção e os vetos.\n\nA taxa de 5% é justa ou vai sobrar para quem empreende? Comenta aí.\n\nSiga @rodada.tech para a rodada diária de IA, startups e tecnologia.\n\nFonte: Startups (10/12/2026), Telesíntese e Money Times\nFoto: Wikimedia Commons (Mark Zuckerberg); prints: Reprodução/Startups\n\n#bigtech #cidedigital #startups #tecnologia #impostos #publicidadedigital #marketplace #brasil #empreendedorismo #regulacao",
+  "checagem": {
+    "verdadeira": "Startups (10/12/2026) https://startups.com.br/negocios/big-techs/big-techs-pagarao-mais-impostos-no-brasil-entenda/ (5%, R$ 29 bi em 4 anos, critérios, exceções, IAB); Telesíntese https://telesintese.com.br/cide-digital-e-aprovada-pela-camara-por-361-votos-a-122 (361 a 122); Money Times https://www.moneytimes.com.br/camara-rejeita-flexibilizacoes-do-senado-e-projeto-de-lei-do-ajuste-fiscal-vai-para-sancao-de-lula-fets/ e Congresso em Foco https://www.congressoemfoco.com.br/noticia/132382/camara-aprova-ajuste-que-taxa-big-techs-e-bancos-texto-vai-a-sancao (conclusão e sanção); Portal da Câmara (aprovação). Detalhes lidos no texto do Startups; conclusão e sanção conforme manchetes de Money Times e Congresso em Foco (sites bloqueados no ambiente, só manchetes conferidas).",
+    "numero_central_conferido": true,
+    "relevancia": 8
+  },
+  "reel": {
+    "horario": "19:00",
+    "trial": true
+  }
+}
