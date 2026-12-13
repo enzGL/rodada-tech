@@ -1,0 +1,63 @@
+{
+  "edicao": 1,
+  "data": "2026-12-13",
+  "horario": "12:00",
+  "versao_modelo": 4,
+  "formato": "3:4",
+  "editoria": "Fintech",
+  "fonte": "Brazil Journal e SpaceMoney",
+  "fonte_url": "https://braziljournal.com/nubank-projeta-roe-acima-de-40-acao-dispara",
+  "fotos": [
+    {
+      "commons": "File:David Vélez.jpg",
+      "credito": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/David_V%C3%A9lez.jpg/1920px-David_V%C3%A9lez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "01/foto-1.jpg"
+    },
+    {
+      "print": "https://braziljournal.com/nubank-projeta-roe-acima-de-40-acao-dispara",
+      "rolar_ate": "A ação do Nubank sobe mais de 6%",
+      "sem_anuncio": true,
+      "credito": "Reprodução/Brazil Journal",
+      "largura": 900,
+      "altura": 400,
+      "arquivo": "01/foto-2.jpg"
+    },
+    {
+      "print": "https://braziljournal.com/nubank-projeta-roe-acima-de-40-acao-dispara",
+      "rolar_ate": "No evento, o banco disse ainda",
+      "sem_anuncio": true,
+      "credito": "Reprodução/Brazil Journal",
+      "largura": 900,
+      "altura": 1000,
+      "arquivo": "01/foto-3.jpg"
+    }
+  ],
+  "capa": {
+    "manchete": "Nubank mira *ROE acima de 40%* em 2031, lança recompra de US$ 2 bilhões e a ação sobe 6% no Investor Day",
+    "foto": 1,
+    "posicao": "center 25%"
+  },
+  "slides": [
+    {
+      "foto": 2,
+      "encaixe": "moldura",
+      "texto": "No primeiro Investor Day, em Nova York, o banco disse que quer ROE *acima de 40% até 2031*. No terceiro trimestre, foi de 32%."
+    },
+    {
+      "foto": 3,
+      "encaixe": "moldura",
+      "texto": "Também projeta receita de *US$ 30 por cliente* ativo (era US$ 18) e anunciou recompra de ações de US$ 2 bilhões."
+    }
+  ],
+  "legenda": "Nubank mira ROE acima de 40% em 2031, lança recompra de US$ 2 bilhões e a ação sobe 6% no Investor Day\n\nNo primeiro Investor Day, realizado em Nova York, o Nubank apresentou um cenário de retorno sobre patrimônio (ROE) acima de 40% até 2031, contra 32% no terceiro trimestre de 2026. O banco também anunciou um programa de recompra de até US$ 2 bilhões em ações, com prazo até 31 de dezembro de 2027, o dobro do programa anterior, de US$ 1 bilhão. As ações subiram cerca de 6% no dia.\n\nOlha o detalhe: a meta inclui receita média por cliente ativo de cerca de US$ 30 (era US$ 18 no terceiro trimestre) e eficiência operacional perto de 15%. O banco diz que clientes que o têm como banco principal geram 3 vezes mais receita. Ele tem 27% de principalidade no Brasil, contra 12% do segundo colocado. Parte da imprensa trata os números como meta, mas o próprio Nubank os apresenta como cenário ilustrativo, que depende de execução e da qualidade do crédito. O Itaú, em relatório citado pelo Brazil Journal, preferiu ficar de fora por ora, citando o cenário macro e a regulação.\n\nPra quem constrói: o Nubank diz que o plano é crescimento orgânico e que a barra para grandes aquisições é muito alta, com espaço só para acqui-hires como o da Hyperplane.\n\nO Nubank consegue entregar um ROE de 40%? Comenta aí.\n\nSiga @rodada.tech para a rodada diária de IA, startups e tecnologia.\n\nFonte: Brazil Journal e SpaceMoney\nFoto: Wikimedia Commons (David Vélez); prints: Reprodução/Brazil Journal\n\n#nubank #fintech #startups #bancodigital #investorday #davidvelez #mercadofinanceiro #brasil #tecnologia #empreendedorismo",
+  "checagem": {
+    "verdadeira": "Brazil Journal https://braziljournal.com/nubank-projeta-roe-acima-de-40-acao-dispara (ROE, ARPAC, eficiência, principalidade, Itaú); SpaceMoney https://www.spacemoney.com.br/investimentos/nubank-recompra-us2-bilhoes/ e https://www.spacemoney.com.br/investimentos/acoes/nubank-roe-40-recompra-us-2-bilhoes (recompra de US$ 2 bi até 31/12/2027); Let's Money e Antihype (cenário ilustrativo). Evento de 8 a 9/12/2026, mais de 24h, aceito por ser a melhor pauta brasileira do fim de semana.",
+    "numero_central_conferido": true,
+    "relevancia": 8
+  },
+  "reel": {
+    "horario": "19:00",
+    "trial": true
+  }
+}
