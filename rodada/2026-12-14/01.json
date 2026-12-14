@@ -1,0 +1,63 @@
+{
+  "edicao": 1,
+  "data": "2026-12-14",
+  "horario": "12:00",
+  "versao_modelo": 4,
+  "formato": "3:4",
+  "editoria": "Big tech",
+  "fonte": "Startups e TechCrunch",
+  "fonte_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+  "fotos": [
+    {
+      "commons": "File:Mark Zuckerberg (2025).jpg",
+      "credito": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mark_Zuckerberg_%282025%29.jpg/1920px-Mark_Zuckerberg_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "01/foto-1.jpg"
+    },
+    {
+      "print": "https://startups.com.br/negocios/inteligencia-artificial/meta-bloqueia-instinct-no-whatsapp-enquanto-expande-o-proprio-agente-de-ia/",
+      "rolar_ate": "A Meta vai remover",
+      "sem_anuncio": true,
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 700,
+      "arquivo": "01/foto-2.jpg"
+    },
+    {
+      "print": "https://startups.com.br/negocios/inteligencia-artificial/meta-bloqueia-instinct-no-whatsapp-enquanto-expande-o-proprio-agente-de-ia/",
+      "sem_anuncio": true,
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 700,
+      "arquivo": "01/foto-3.jpg",
+      "rolar_ate": "Brasil, Europa e Turquia"
+    }
+  ],
+  "capa": {
+    "manchete": "Meta tira do WhatsApp o agente da Instinct, startup de US$ 10 bilhões, em quase todo o mundo, mas o *Brasil ficou de fora*",
+    "foto": 1,
+    "posicao": "center 25%"
+  },
+  "slides": [
+    {
+      "foto": 2,
+      "encaixe": "moldura",
+      "texto": "A partir de hoje, o agente da Instinct sai do WhatsApp na maior parte do mundo. Quem confirmou foi o CEO, *Noah Shinn*."
+    },
+    {
+      "foto": 3,
+      "encaixe": "moldura",
+      "texto": "Brasil, Europa e Turquia são exceções: reguladores *obrigaram a Meta* a manter assistentes rivais no app."
+    }
+  ],
+  "legenda": "Meta tira do WhatsApp o agente da Instinct, startup de US$ 10 bilhões, em quase todo o mundo, mas o Brasil ficou de fora\n\nA partir de segunda-feira (14), o agente de IA da Instinct deixa de funcionar no WhatsApp na maior parte do mundo. A informação foi confirmada ao TechCrunch pelo CEO da startup, Noah Shinn. A Meta proibiu chatbots de IA de uso geral de terceiros no WhatsApp Business em outubro de 2025, com vigência a partir de janeiro de 2026. A Instinct foi avaliada em US$ 10 bilhões depois de captar US$ 1 bilhão em setembro, com Sequoia, Benchmark e Coatue.\n\nOlha o detalhe: Brasil, Europa e Turquia são exceções, porque reguladores intervieram para que assistentes rivais sigam no app. No Brasil, a ação foi do Cade. Enquanto isso, a Meta expande o próprio agente, o Muse, que chegou ao país em 3 de dezembro. A francesa Twin, também afetada, tem 30 dias para encerrar a operação fora dessas regiões.\n\nPra quem constrói: se o seu produto depende do WhatsApp como canal para um agente de IA, o Brasil hoje é um dos poucos lugares onde a porta segue aberta. A regra pode mudar, e a dependência de uma única plataforma é risco de negócio.\n\nA Meta deveria poder barrar agentes rivais no WhatsApp? Comenta aí.\n\nSiga @rodada.tech para a rodada diária de IA, startups e tecnologia.\n\nFonte: TechCrunch e Startups\nFoto: Wikimedia Commons (Mark Zuckerberg); prints: Reprodução/Startups\n\n#whatsapp #meta #ia #agentesdeia #startups #cade #muse #instinct #bigtech #brasil #tecnologia",
+  "checagem": {
+    "verdadeira": "TechCrunch 10/12/2026 https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/ (CEO Noah Shinn, remoção em 14/12, exceções Europa, Brasil e Turquia); Startups 11/12/2026 https://startups.com.br/negocios/inteligencia-artificial/meta-bloqueia-instinct-no-whatsapp-enquanto-expande-o-proprio-agente-de-ia/ (US$ 10 bi, US$ 1 bi em setembro, Twin 30 dias, Muse no Brasil em 3/12); Engadget (porta-voz da Meta) e Dealroom. Papel do Cade conforme resumo secundário, sem fonte primária aberta. Evento de vigência é hoje, 14/12.",
+    "numero_central_conferido": true,
+    "relevancia": 8
+  },
+  "reel": {
+    "horario": "19:00",
+    "trial": true
+  }
+}
