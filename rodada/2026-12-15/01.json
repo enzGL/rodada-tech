@@ -1,0 +1,62 @@
+{
+  "edicao": 1,
+  "data": "2026-12-15",
+  "horario": "12:00",
+  "versao_modelo": 4,
+  "formato": "3:4",
+  "editoria": "Demissões",
+  "fonte": "Startups",
+  "fonte_url": "https://startups.com.br/negocios/sankhya-demite-7-apos-garantir-r-936m-do-bndes-para-investimentos-em-ia/",
+  "fotos": [
+    {
+      "commons": "File:Uberlandia Minas Gerais.jpg",
+      "credito": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Uberlandia_Minas_Gerais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "01/foto-1.jpg"
+    },
+    {
+      "print": "https://startups.com.br/negocios/sankhya-demite-7-apos-garantir-r-936m-do-bndes-para-investimentos-em-ia/",
+      "sem_anuncio": true,
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 700,
+      "arquivo": "01/foto-2.jpg"
+    },
+    {
+      "print": "https://startups.com.br/negocios/sankhya-demite-7-apos-garantir-r-936m-do-bndes-para-investimentos-em-ia/",
+      "rolar_ate": "reestruturação organizacional",
+      "sem_anuncio": true,
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 700,
+      "arquivo": "01/foto-3.jpg"
+    }
+  ],
+  "capa": {
+    "manchete": "Sankhya, ERP de Uberlândia, demite 140 pessoas, cerca de *7% do quadro*, duas semanas após garantir R$ 93,6 milhões do BNDES para IA",
+    "foto": 1,
+    "posicao": "center 40%"
+  },
+  "slides": [
+    {
+      "foto": 2,
+      "encaixe": "moldura",
+      "texto": "A Sankhya cortou *140 profissionais*, cerca de 7% do quadro, na sexta-feira (11). A empresa tem mais de 2 mil colaboradores."
+    },
+    {
+      "foto": 3,
+      "encaixe": "moldura",
+      "texto": "Os R$ 93,6 milhões do BNDES foram anunciados em 25/11. A empresa fala em *reestruturação organizacional* para as prioridades de 2027."
+    }
+  ],
+  "legenda": "Sankhya, ERP de Uberlândia, demite 140 pessoas, cerca de 7% do quadro, duas semanas após garantir R$ 93,6 milhões do BNDES para IA\n\nA Sankhya desligou 140 profissionais na sexta-feira (11), cerca de 7% da força de trabalho, segundo a própria empresa. A companhia, fundada em 1989 em Uberlândia (MG), tem mais de 2 mil colaboradores e mais de 35 mil clientes, em sua maioria micro, pequenas e médias empresas. Os cortes vieram cerca de duas semanas depois de o BNDES aprovar R$ 93,6 milhões, pelo programa BNDES Mais Inovação, para investir em IA, anunciados em 25/11.\n\nOlha o detalhe: a Sankhya diz que fez uma \"reestruturação organizacional\" para acompanhar o mercado e as prioridades estratégicas de 2027, mas não informou áreas afetadas nem valores de indenização. Fenati, Sindpd-SP e Sinttec afirmam que a negociação coletiva foi concluída em 9/12, com verbas rescisórias integrais, indenização adicional proporcional ao tempo de casa, plano de saúde temporário, apoio psicológico e recolocação. A empresa encerrou 2025 com cerca de R$ 740 milhões em ARR e dizia querer chegar a R$ 1 bilhão em 2026.\n\nPra quem constrói: empresa que se vende como \"AI-First\" e corta time no mesmo mês em que recebe dinheiro público para IA mostra para onde vai a conta. Se você trabalha com software de gestão, o recado é que a IA entra no plano de 2027 junto com o corte de custo.\n\nVocê acha que dinheiro público para IA deveria vir com meta de manutenção de empregos? Comenta aí.\n\nSiga @rodada.tech para a rodada diária de IA, startups e tecnologia.\n\nFonte: Startups\nFoto: Wikimedia Commons (Uberlândia); prints: Reprodução/Startups\n\n#sankhya #bndes #demissoes #ia #startups #erp #uberlandia #tecnologia #brasil #saas",
+  "checagem": {
+    "verdadeira": "Startups 14/12/2026 https://startups.com.br/negocios/sankhya-demite-7-apos-garantir-r-936m-do-bndes-para-investimentos-em-ia/ (140 desligados, ~7%, confirmado pela empresa); comunicado conjunto Fenati, Sindpd-SP, Sinttec e Sankhya (documento oficial, 11/12/2026) https://sindpd.org.br/2026/12/11/comunicado-conjunto-fenati-sindpd-sinttec-sankhya/ (negociação concluída em 9/12, pacote de apoio); BNDES R$ 93,6 milhões confirmado por Baguete (26/11/2026) https://www.baguete.com.br/noticias/sankhya-levanta-r-93-6-milhoes-com-bndes e Paraíba Business. Não é acusação: a empresa confirmou os cortes. Divergência menor de ARR (R$ 740 mi na Startups, R$ 770 mi em outra fonte) e de quadro (2 mil vs 2,8 mil), por isso o texto atribui os números à empresa.",
+    "numero_central_conferido": true,
+    "relevancia": 8
+  },
+  "reel": {
+    "horario": "19:00",
+    "trial": true
+  }
+}
