@@ -1,0 +1,67 @@
+{
+  "edicao": 1,
+  "data": "2026-12-17",
+  "horario": "12:00",
+  "versao_modelo": 4,
+  "formato": "3:4",
+  "editoria": "Aquisição",
+  "fonte": "Startups e comunicado da SKF",
+  "fonte_url": "https://startups.com.br/negocios/ma/skf-compra-catarinense-dynamox-por-r-637m-para-acelerar-servicos-com-ia/",
+  "fotos": [
+    {
+      "url": "https://startups.com.br/wp-content/uploads/2026/12/SKF-jundiai.jpg",
+      "credito": "Divulgação/SKF",
+      "arquivo": "01/foto-1.jpg"
+    },
+    {
+      "print": "https://startups.com.br/negocios/ma/skf-compra-catarinense-dynamox-por-r-637m-para-acelerar-servicos-com-ia/",
+      "sem_anuncio": true,
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 1000,
+      "arquivo": "01/foto-2.jpg"
+    },
+    {
+      "print": "https://startups.com.br/negocios/ma/skf-compra-catarinense-dynamox-por-r-637m-para-acelerar-servicos-com-ia/",
+      "sem_anuncio": true,
+      "rolar_ate": "mais de 350",
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 1000,
+      "arquivo": "01/foto-3.jpg"
+    }
+  ],
+  "capa": {
+    "manchete": "Sueca SKF compra a Dynamox, startup de Florianópolis de IA industrial, por *US$ 110 milhões* (R$ 637 milhões)",
+    "foto": 1,
+    "posicao": "center 40%"
+  },
+  "slides": [
+    {
+      "foto": 2,
+      "encaixe": "moldura",
+      "texto": "A SKF anunciou a compra da Dynamox por *US$ 110 milhões*, cerca de R$ 637 milhões. O fechamento depende das autoridades de concorrência e é esperado no 1º semestre de 2027."
+    },
+    {
+      "foto": 3,
+      "encaixe": "moldura",
+      "texto": "Fundada em 2015, a Dynamox tem mais de 350 funcionários e atua em mais de 50 países. A receita estimada para 2026 é de *US$ 33 milhões*."
+    },
+    {
+      "foto": 1,
+      "encaixe": "cheia",
+      "posicao": "center 40%",
+      "texto": "Sensores sem fio e IA preveem falhas em máquinas de mineração, siderurgia e celulose. Em onze anos, a catarinense virou alvo de uma gigante de *130 países*."
+    }
+  ],
+  "legenda": "Sueca SKF compra a Dynamox, startup de Florianópolis de IA industrial, por US$ 110 milhões\n\nA SKF, gigante sueca de rolamentos fundada em 1907, anunciou na quarta-feira (16) a compra da Dynamox, startup de Florianópolis (SC) de monitoramento industrial e manutenção preditiva. O preço é de US$ 110 milhões, cerca de R$ 637 milhões. O fechamento depende de aprovação das autoridades de defesa da concorrência e está previsto para o primeiro semestre de 2027. Depois disso, a Dynamox passa a integrar a divisão Bearings Solutions do grupo.\n\nA Dynamox foi fundada em 2015, tem mais de 350 funcionários e atua em mais de 50 países. Seus sensores sem fio cruzam dados de vibração, temperatura, corrente e tensão, e a IA na nuvem aponta falhas antes de a máquina parar. Os clientes estão em mineração, siderurgia, bioenergia e papel e celulose. A receita estimada para 2026 é de cerca de US$ 33 milhões.\n\nOlha o detalhe: o preço equivale a cerca de 3,3 vezes a receita esperada de 2026. \"A Dynamox nos traz tecnologia sem fio de ponta e uma plataforma escalável com IA que complementa nossos recursos atuais\", disse Rickard Gustafson, CEO do grupo SKF.\n\nPra quem constrói: IA industrial brasileira com sensor próprio, dado na nuvem e cliente recorrente já atrai comprador global. Hardware com software também dá saída.\n\nO que essa venda diz sobre o mercado de IA industrial no Brasil? Comenta aí e marca quem trabalha com startup de hardware.\n\nSiga @rodada.tech para a rodada diária de IA, startups e tecnologia.\n\nFonte: Startups (16/12/2026) e comunicado da SKF\nFoto: Divulgação/SKF; prints: Reprodução/Startups\n\n#startups #startupsbrasileiras #ia #aquisicao #ma #industria40 #manutencaopreditiva #iot #florianopolis #inteligenciaartificial #tecnologia",
+  "checagem": {
+    "verdadeira": "Comunicado oficial da SKF (PR Newswire, 16/12/2026: https://www.prnewswire.com/news-releases/skf-to-acquire-dynamox-accelerating-growth-in-services-and-ai-driven-predictive-maintenance-302969476.html): preço MUSD 110, fechamento no 1º semestre de 2027 sujeito a antitruste, fundada em 2015, mais de 350 funcionários, receita 2026 de cerca de MUSD 33. Startups 16/12/2026 (https://startups.com.br/negocios/ma/skf-compra-catarinense-dynamox-por-r-637m-para-acelerar-servicos-com-ia/): R$ 637 mi, mais de 50 países, citação de Rickard Gustafson. Também: Times Brasil, NSC Total, Dealroom e MarketScreener.",
+    "numero_central_conferido": true,
+    "relevancia": 9
+  },
+  "reel": {
+    "horario": "19:00",
+    "trial": true
+  }
+}
