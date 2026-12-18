@@ -1,0 +1,69 @@
+{
+  "edicao": 1,
+  "data": "2026-12-18",
+  "horario": "12:00",
+  "versao_modelo": 4,
+  "formato": "3:4",
+  "editoria": "Rodada de investimento",
+  "fonte": "Startups, com dados da Databricks",
+  "fonte_url": "https://startups.com.br/negocios/rodada-de-investimento/databricks-levanta-us-4b-e-ceo-diz-que-empresa-vai-abrir-capital/",
+  "fotos": [
+    {
+      "commons": "File:Databricks Ali Ghodsi 26.jpg",
+      "credito": "DKP415/Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Databricks_Ali_Ghodsi_26.jpg/1920px-Databricks_Ali_Ghodsi_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "01/foto-1.jpg"
+    },
+    {
+      "print": "https://startups.com.br/negocios/rodada-de-investimento/databricks-levanta-us-4b-e-ceo-diz-que-empresa-vai-abrir-capital/",
+      "sem_anuncio": true,
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 1000,
+      "arquivo": "01/foto-2.jpg",
+      "rolar_ate": "Mesmo com a valorização"
+    },
+    {
+      "print": "https://startups.com.br/negocios/rodada-de-investimento/databricks-levanta-us-4b-e-ceo-diz-que-empresa-vai-abrir-capital/",
+      "sem_anuncio": true,
+      "rolar_ate": "A receita anualizada",
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 1000,
+      "arquivo": "01/foto-3.jpg"
+    }
+  ],
+  "capa": {
+    "manchete": "Databricks capta *US$ 4 bilhões* liderada pela TPG, vale US$ 236 bilhões e o CEO Ali Ghodsi confirma que vai abrir capital",
+    "foto": 1,
+    "posicao": "center 30%"
+  },
+  "slides": [
+    {
+      "foto": 2,
+      "encaixe": "moldura",
+      "texto": "A Databricks levantou *US$ 4 bilhões* em rodada liderada pela TPG, com Clearlake, J.P. Morgan Asset Management e T. Rowe Price. O valuation sobe para US$ 236 bilhões."
+    },
+    {
+      "foto": 3,
+      "encaixe": "moldura",
+      "texto": "A receita anualizada passou de *US$ 8 bilhões* no 3º trimestre, alta de mais de 70% em um ano. Em agosto, a empresa valia US$ 190 bilhões."
+    },
+    {
+      "foto": 1,
+      "encaixe": "cheia",
+      "posicao": "center 30%",
+      "texto": "\"Vamos abrir capital\", disse Ali Ghodsi, sem data definida. No Brasil, a Databricks já anunciou *R$ 1,5 bilhão* em investimentos em três anos."
+    }
+  ],
+  "legenda": "Databricks capta US$ 4 bilhões liderada pela TPG, vale US$ 236 bilhões e o CEO confirma que vai abrir capital\n\nA Databricks, plataforma de dados e IA fundada em 2013, anunciou na quarta-feira (16) uma rodada de US$ 4 bilhões liderada pela TPG. Clearlake, J.P. Morgan Asset Management e contas assessoradas pela T. Rowe Price co-lideraram. O valuation chegou a US$ 236 bilhões, cerca de 24% acima dos US$ 190 bilhões de agosto.\n\nA receita anualizada superou US$ 8 bilhões no terceiro trimestre, com crescimento de mais de 70% sobre o ano anterior. O dinheiro vai para o Genie, agente autônomo para trabalho corporativo complexo, e para a camada de contexto Unity Ontology. O CEO Ali Ghodsi afirmou que a empresa vai abrir capital, sem cronograma. O cofundador Arsalan Tavakoli disse à Bloomberg que a Databricks gera caixa positivo há 12 meses.\n\nOlha o detalhe: pelo preço da rodada, a Databricks vale cerca de 29,5 vezes a receita anualizada e cerca de 2,4 vezes a Snowflake, avaliada em torno de US$ 100 bilhões, segundo o Startups.\n\nPra quem constrói: a Databricks já anunciou, em setembro, mais de R$ 1,5 bilhão em investimentos no Brasil em três anos, com clientes como Banco do Brasil, Bradesco, iFood e Natura. Quem trabalha com dados e IA corporativa no país tem uma gigante crescendo ao lado.\n\nVocê acha que o IPO da Databricks sai em 2027? Comenta aí.\n\nSiga @rodada.tech para a rodada diária de IA, startups e tecnologia.\n\nFonte: Startups (17/12/2026), com dados da Databricks\nFoto: DKP415/Wikimedia Commons (CC BY-SA 4.0); prints: Reprodução/Startups\n\n#databricks #startups #ia #ipo #venturecapital #dados #inteligenciaartificial #tecnologia #bigdata #investimento",
+  "checagem": {
+    "verdadeira": "Startups 17/12/2026 (https://startups.com.br/negocios/rodada-de-investimento/databricks-levanta-us-4b-e-ceo-diz-que-empresa-vai-abrir-capital/): US$ 4 bi, TPG, US$ 236 bi, receita > US$ 8 bi, IPO. Confirmado em Tech in Asia, Tech Funding News, ShiftDelete e Marketspeaker (16 e 17/12/2026). R$ 1,5 bi no Brasil: Bloomberg Línea e Mobile Time (16/09/2026). Comunicado da Databricks não acessível pela rede do ambiente.",
+    "numero_central_conferido": true,
+    "relevancia": 8
+  },
+  "reel": {
+    "horario": "19:00",
+    "trial": true
+  }
+}
