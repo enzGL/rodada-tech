@@ -1,0 +1,68 @@
+{
+  "edicao": 1,
+  "data": "2026-12-19",
+  "horario": "12:00",
+  "versao_modelo": 4,
+  "formato": "3:4",
+  "editoria": "Inteligência artificial",
+  "fonte": "Startups, com dados da MSW Capital",
+  "fonte_url": "https://startups.com.br/negocios/inteligencia-artificial/startups-de-ia-brasileiras-batem-recorde-de-captacao-em-2026/",
+  "fotos": [
+    {
+      "url": "https://startups.com.br/wp-content/uploads/2026/10/1320-X-768-55.jpg",
+      "credito": "Divulgação/Tractian",
+      "arquivo": "01/foto-1.jpg"
+    },
+    {
+      "print": "https://startups.com.br/negocios/inteligencia-artificial/startups-de-ia-brasileiras-batem-recorde-de-captacao-em-2026/",
+      "sem_anuncio": true,
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 1000,
+      "arquivo": "01/foto-2.jpg",
+      "rolar_ate": "Para se ter uma ideia"
+    },
+    {
+      "print": "https://startups.com.br/negocios/inteligencia-artificial/startups-de-ia-brasileiras-batem-recorde-de-captacao-em-2026/",
+      "sem_anuncio": true,
+      "rolar_ate": "Tractian",
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 1000,
+      "arquivo": "01/foto-3.jpg"
+    }
+  ],
+  "capa": {
+    "manchete": "Startups brasileiras de IA captam *R$ 3,27 bilhões* em 2026, mais que 2024 e 2025 somados, e a Tractian leva 22% de tudo desde 2022",
+    "foto": 1,
+    "posicao": "center 30%"
+  },
+  "slides": [
+    {
+      "foto": 2,
+      "encaixe": "moldura",
+      "texto": "Em 2026, startups brasileiras com IA no centro do produto captaram *R$ 3,27 bilhões*. É mais que 2025 (R$ 1,43 bi) e 2024 (R$ 1,42 bi) somados."
+    },
+    {
+      "foto": 3,
+      "encaixe": "moldura",
+      "texto": "O ano responde por *43%* dos R$ 7,54 bilhões captados desde 2022. A Tractian sozinha concentra 22% do total, com a Série D de US$ 130 milhões."
+    },
+    {
+      "foto": 1,
+      "encaixe": "cheia",
+      "posicao": "center 30%",
+      "texto": "Das empresas com estágio conhecido, *78%* ainda estão em pré-seed, anjo ou seed. Só 5 chegaram à Série B ou além."
+    }
+  ],
+  "legenda": "Startups brasileiras de IA captam R$ 3,27 bilhões em 2026, mais que 2024 e 2025 somados\n\nO levantamento da MSW Capital, o Mapa IA Brasil (3ª edição), mostra que as startups com IA no centro do produto captaram R$ 3,27 bilhões em 2026. Em 2025 foram R$ 1,43 bilhão e em 2024, R$ 1,42 bilhão. O ano já responde por 43% dos R$ 7,54 bilhões captados desde 2022, em 203 rodadas públicas de 146 startups. O mapa saiu de 162 startups na primeira edição, em outubro, para 282 agora.\n\nAs maiores rodadas: Tractian (US$ 130 milhões na Série D, valuation de US$ 1,4 bilhão), Enter (cerca de R$ 500 milhões na Série B, valuation de US$ 1,2 bilhão), Decade (US$ 85 milhões, a maior rodada seed da América Latina), Pax (US$ 40 milhões) e Jota (US$ 30 milhões na Série A).\n\nOlha o detalhe: a Tractian sozinha concentra 22% de tudo o que foi captado desde 2022. Das 128 empresas com estágio conhecido, 100 (78%) estão em pré-seed, anjo ou seed e só 5 chegaram à Série B ou além: Enter, Incognia, Nagro, Tractian e Unico.\n\nPra quem constrói: o dinheiro existe, mas está concentrado em poucas apostas. Entre os fundos, Norte Ventures (17 empresas), Canary (13) e Alexia Ventures e Bossa Invest (10 cada) lideram em número de investidas.\n\nA IA brasileira está mesmo maturando ou o dinheiro está concentrado demais? Comenta aí.\n\nSiga @rodada.tech para a rodada diária de IA, startups e tecnologia.\n\nFonte: Startups (18/12/2026), com dados da MSW Capital\nFoto: Divulgação/Tractian; prints: Reprodução/Startups\n\n#startups #ia #inteligenciaartificial #venturecapital #tractian #brasil #investimento #tecnologia #unicornio #mapaiabrasil",
+  "checagem": {
+    "verdadeira": "Startups 18/12/2026 (https://startups.com.br/negocios/inteligencia-artificial/startups-de-ia-brasileiras-batem-recorde-de-captacao-em-2026/), com dados do Mapa IA Brasil da MSW Capital (levantamento próprio). Rodadas citadas conferidas em Brazil Journal e Bloomberg Línea (Tractian, US$ 130 mi, US$ 1,4 bi, out/2026). Edições anteriores do mapa (162 em outubro, 232 em novembro, R$ 2,9 bi em 2026) batem com a tendência. Terceira edição não localizada em 2ª fonte independente: número vem da própria MSW. Sem acusação a pessoa ou empresa.",
+    "numero_central_conferido": true,
+    "relevancia": 7
+  },
+  "reel": {
+    "horario": "19:00",
+    "trial": true
+  }
+}
