@@ -1,0 +1,68 @@
+{
+  "edicao": 1,
+  "data": "2026-12-20",
+  "horario": "12:00",
+  "versao_modelo": 4,
+  "formato": "3:4",
+  "editoria": "Regulação de IA",
+  "fonte": "Startups, com dados da Câmara dos Deputados",
+  "fonte_url": "https://startups.com.br/negocios/inteligencia-artificial/entidades-de-startups-pedem-mais-tempo-para-camara-votar-marco-legal-da-ia/",
+  "fotos": [
+    {
+      "url": "https://startups.com.br/wp-content/uploads/2026/12/Parlamentares-na-sessao-conjunta-do-Congresso-Nacional-da-ultima-quinta-feira-17-Credito-Vinicius-Loures-Camara-dos-Deputados.jpg",
+      "credito": "Vinicius Loures/Câmara dos Deputados",
+      "arquivo": "01/foto-1.jpg"
+    },
+    {
+      "print": "https://startups.com.br/negocios/inteligencia-artificial/entidades-de-startups-pedem-mais-tempo-para-camara-votar-marco-legal-da-ia/",
+      "sem_anuncio": true,
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 1000,
+      "rolar_ate": "praticamente uma nova lei",
+      "arquivo": "01/foto-2.jpg"
+    },
+    {
+      "print": "https://startups.com.br/negocios/inteligencia-artificial/entidades-de-startups-pedem-mais-tempo-para-camara-votar-marco-legal-da-ia/",
+      "sem_anuncio": true,
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 1000,
+      "rolar_ate": "faturamento",
+      "arquivo": "01/foto-3.jpg"
+    }
+  ],
+  "capa": {
+    "manchete": "Câmara aprova urgência do marco da IA por 298 a 154, e a multa pode chegar a *2% do faturamento global*",
+    "foto": 1,
+    "posicao": "center 30%"
+  },
+  "slides": [
+    {
+      "foto": 2,
+      "encaixe": "moldura",
+      "texto": "A Câmara aprovou na quarta (16) a urgência do PL 2.338/2023 por *298 votos a 154*. O texto pode ir direto ao plenário, sem passar por comissão."
+    },
+    {
+      "foto": 3,
+      "encaixe": "moldura",
+      "texto": "No substitutivo, a multa fica em até *2% do faturamento bruto global* por infração, sem o teto de R$ 50 milhões do texto do Senado."
+    },
+    {
+      "foto": 1,
+      "encaixe": "cheia",
+      "posicao": "center 30%",
+      "texto": "Entidades de startups, como a Abstartups, pedem tempo: o texto novo seria *\"praticamente uma nova lei\"*. A votação deve ficar para segunda (21)."
+    }
+  ],
+  "legenda": "Câmara aprova urgência do marco legal da IA por 298 a 154, e a multa pode chegar a 2% do faturamento global\n\nNa quarta-feira (16), a Câmara dos Deputados aprovou a urgência do PL 2.338/2023, o marco legal da inteligência artificial, por 298 votos a 154, com duas abstenções. Com isso, o texto pode ir direto ao plenário, sem passar por comissão especial. O relator, Aguinaldo Ribeiro (PP-PB), apresentou o substitutivo no mesmo dia, e a votação do mérito deve ficar para segunda-feira (21). Se a Câmara mudar o texto, ele volta ao Senado antes da sanção.\n\nO que muda em relação ao texto aprovado pelo Senado em 2024: a multa continua em até 2% do faturamento, mas a base passa a ser o faturamento bruto global e some o teto de R$ 50 milhões por infração.\n\nOlha o detalhe: em carta aberta, Abstartups, ALAS e outras entidades dizem que o substitutivo \"não é um ajuste: é praticamente uma nova lei\". Pelos cálculos delas, 86% dos dispositivos foram alterados ou são novos, os casos de alto risco sobem de 12 para 16 e o prazo de adaptação cai de 730 dias para 12 meses. Elas pedem que o texto final seja publicado com 15 dias de antecedência e que haja audiência pública antes da votação.\n\nPra quem constrói: se você tem chatbot, agente ou qualquer IA em produção, vale ler o substitutivo agora. A regra de alto risco e o prazo de adaptação podem mexer no seu roadmap em 2027.\n\nVotar em ritmo acelerado ajuda ou atrapalha quem constrói IA no Brasil? Comenta aí.\n\nSiga @rodada.tech para a rodada diária de IA, startups e tecnologia.\n\nFonte: Startups (18/12/2026), com dados da Câmara dos Deputados\nFoto: Vinicius Loures/Câmara dos Deputados; print: Reprodução/Startups\n\n#marcolegaldaia #pl2338 #inteligenciaartificial #startups #regulacao #camara #abstartups #ia #tecnologia #brasil",
+  "checagem": {
+    "verdadeira": "Startups 18/12/2026 (https://startups.com.br/negocios/inteligencia-artificial/entidades-de-startups-pedem-mais-tempo-para-camara-votar-marco-legal-da-ia/): carta de 17/12 de Abstartups, ALAS e outras, substitutivo de 192 páginas, 86% alterado, alto risco 12 para 16, 730 dias para 12 meses, multa 2% do faturamento bruto global sem teto de R$ 50 mi, votação prevista para 21/12. Urgência 298 a 154 e 2 abstenções em 16/12 confirmada por O Povo, Times Brasil, Revista Oeste, Cardinot, O Cafezinho e Regional Notícia (16 e 17/12/2026). Multa sem teto e mudança da base confirmadas em busca por outros veículos. Os números de 86%, 12 para 16 e 730 dias vêm da carta das entidades e estão atribuídos a elas. Votação do mérito na segunda (21) é previsão, não confirmada em fonte oficial. Sem acusação a pessoa ou empresa.",
+    "numero_central_conferido": true,
+    "relevancia": 9
+  },
+  "reel": {
+    "horario": "19:00",
+    "trial": true
+  }
+}
