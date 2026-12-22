@@ -1,0 +1,54 @@
+{
+  "edicao": 1,
+  "data": "2026-12-22",
+  "horario": "12:00",
+  "versao_modelo": 4,
+  "formato": "3:4",
+  "editoria": "Regulação fintech",
+  "fonte": "Startups, com dados do Diário Oficial da União",
+  "fonte_url": "https://startups.com.br/negocios/fintech/bc-endurece-regras-para-fintechs-e-exchanges-de-cripto/",
+  "fotos": [
+    {
+      "commons": "File:Edifício \"Sede\" do Banco Central do Brasil em Brasília.jpg",
+      "credito": "Banco Central do Brasil/Wikimedia Commons (CC BY 2.0)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg/1920px-Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "01/foto-1.jpg"
+    },
+    {
+      "print": "https://startups.com.br/negocios/fintech/bc-endurece-regras-para-fintechs-e-exchanges-de-cripto/",
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 520,
+      "arquivo": "01/foto-2.jpg",
+      "seletor": ".single-head"
+    }
+  ],
+  "capa": {
+    "manchete": "BC e CMN publicam 7 resoluções: a partir de 15 de fevereiro, *fintech sem sede física própria* pode perder a licença",
+    "foto": 1,
+    "posicao": "center 40%"
+  },
+  "slides": [
+    {
+      "foto": 2,
+      "encaixe": "moldura",
+      "texto": "São *sete resoluções* no Diário Oficial, todas em vigor em 15 de fevereiro de 2027. Valem para bancos, instituições de pagamento, consórcios e exchanges de cripto."
+    },
+    {
+      "foto": 1,
+      "encaixe": "cheia",
+      "posicao": "center 40%",
+      "texto": "Escritório virtual e coworking não valem mais como sede. O capital precisa ser pago *à vista*, e quem não operar em 12 meses perde a autorização."
+    }
+  ],
+  "legenda": "BC e CMN publicam 7 resoluções que endurecem a abertura de fintechs, bancos e exchanges de cripto\n\nO Diário Oficial da União de segunda-feira (21) trouxe sete resoluções do Conselho Monetário Nacional e do Banco Central que mudam as regras de autorização de bancos, instituições de pagamento, administradoras de consórcio e prestadoras de serviços de ativos virtuais. Todas entram em vigor em 15 de fevereiro de 2027.\n\nO que muda: a sede precisa ser um endereço físico de uso efetivo e exclusivo da instituição, sem escritório virtual nem espaço compartilhado (a exceção é para empresas do mesmo conglomerado). Nas instituições de pagamento, o capital subscrito em dinheiro deve ser pago de forma integral e imediata. E a licença pode ser cancelada em caso de descumprimento contumaz e relevante de requisitos como capital mínimo e sede física, ou se a empresa não começar a operar em até 12 meses.\n\nOlha o detalhe: para instituições de pagamento e exchanges de cripto, a proibição de escritório virtual e coworking já valia desde a Resolução BCB 519, de novembro de 2025. A novidade é a punição com perda da autorização e a extensão da regra para todo o sistema.\n\nPra quem constrói: se a sua fintech depende de licença, confira endereço, capital integralizado e cronograma de operação antes de fevereiro.\n\nSua startup já tem sede própria ou ainda usa coworking? Comenta aí e marca quem trabalha com fintech.\n\nSiga @rodada.tech para a rodada diária de IA, startups e tecnologia.\n\nFonte: Startups (21/12/2026), com dados das Resoluções CMN 5.359 e BCB 633 a 638\nFoto: Banco Central do Brasil/Wikimedia Commons (CC BY 2.0); print: Reprodução/Startups\n\n#fintech #bancocentral #regulacao #startups #startupsbrasileiras #cripto #pagamentos #cmn #empreendedorismo #tecnologia",
+  "checagem": {
+    "verdadeira": "Startups 21/12/2026 (https://startups.com.br/negocios/fintech/bc-endurece-regras-para-fintechs-e-exchanges-de-cripto/): DOU de 21/12, 7 resoluções, vigência 15/2/2027, Res. CMN 5.359 e BCB 633 a 638, sede física exclusiva, capital integral e imediato, cancelamento por descumprimento contumaz. Confirmado em buscas por CNN Brasil (cnnbrasil.com.br/economia/cmn-proibe-bancos-de-manter-sede-em-escritorios-virtuais/), Finsiders Brasil, Let's Money, Folha de Pernambuco e A Crítica (21/12/2026). Texto do DOU/normativos.bcb.gov.br fora da rede liberada. Regra de 12 meses para operar conferida no quadro do Let's Money. Sem acusação a pessoa ou empresa.",
+    "numero_central_conferido": true,
+    "relevancia": 8
+  },
+  "reel": {
+    "horario": "19:00",
+    "trial": true
+  }
+}
