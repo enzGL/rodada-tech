@@ -1,0 +1,64 @@
+{
+  "edicao": 1,
+  "data": "2026-12-25",
+  "horario": "12:00",
+  "versao_modelo": 4,
+  "formato": "3:4",
+  "editoria": "Aquisição",
+  "fonte": "NeoFeed e Brazil Journal",
+  "fonte_url": "https://neofeed.com.br/negocios/dona-da-ticket-reforca-ofensiva-no-cade-contra-compra-da-caju-pelo-ifood/",
+  "fotos": [
+    {
+      "url": "https://neofeed.com.br/wp-content/uploads/2023/06/caju-2.jpg",
+      "credito": "Reprodução/NeoFeed",
+      "arquivo": "01/foto-1.jpg"
+    },
+    {
+      "print": "https://neofeed.com.br/negocios/dona-da-ticket-reforca-ofensiva-no-cade-contra-compra-da-caju-pelo-ifood/",
+      "credito": "Reprodução/NeoFeed",
+      "largura": 900,
+      "altura": 1000,
+      "arquivo": "01/foto-2.jpg"
+    },
+    {
+      "print": "https://startups.com.br/negocios/ma/ifood-compra-caju-e-acirra-competicao-no-mercado-de-beneficios/",
+      "credito": "Reprodução/Startups",
+      "largura": 900,
+      "altura": 1000,
+      "arquivo": "01/foto-3.jpg"
+    }
+  ],
+  "capa": {
+    "manchete": "Dona da Ticket pede ao Cade que barre a compra da *Caju pelo iFood*, negócio de mais de R$ 1 bilhão",
+    "foto": 1,
+    "posicao": "center 78%"
+  },
+  "slides": [
+    {
+      "foto": 2,
+      "encaixe": "moldura",
+      "texto": "A Edenred protocolou no Cade uma petição de 34 páginas. Pede a *reprovação* da compra ou, no mínimo, a separação do iFood Benefícios."
+    },
+    {
+      "foto": 3,
+      "encaixe": "moldura",
+      "texto": "O iFood anunciou a compra em outubro. Juntas, as duas empresas teriam *3 milhões de usuários* e 135 mil empresas clientes."
+    },
+    {
+      "foto": 1,
+      "encaixe": "cheia",
+      "posicao": "center 78%",
+      "texto": "O iFood diz que a operação é legal e que confia na aprovação. Uma nota técnica do Cade, de outubro, não achou indício de prática anticoncorrencial."
+    }
+  ],
+  "legenda": "Dona da Ticket pede ao Cade que barre a compra da Caju pelo iFood\n\nA Edenred, dona da Ticket, protocolou no Cade na terça (22/12) uma petição de 34 páginas como terceira interessada na compra da Caju pelo iFood, anunciada em outubro por mais de R$ 1 bilhão. A empresa pede a reprovação da operação ou, como alternativa, que a aprovação seja condicionada a um spin-off do iFood Benefícios. No mesmo dia, a ABBT, associação que reúne Ticket, Alelo, VR e Pluxee, apresentou uma manifestação semelhante.\n\nSegundo a Edenred, o iFood usaria a posição dominante no delivery para subsidiar o negócio de benefícios, e o Clube iFood, oferecido de graça a quem usa o iFood Benefícios, seria um exemplo. A Ticket projeta que o iFood chegaria à liderança do mercado em 2027, com cerca de 20% de participação.\n\nO iFood respondeu que a aquisição é legal, foi notificada ao Cade em novembro e segue o rito. Disse também que a manifestação da ABBT é \"mais uma tentativa da associação de usar o Cade para preservar o oligopólio\" de suas associadas, segundo o NeoFeed.\n\nOlha o detalhe: segundo o iFood, uma nota técnica do Cade de outubro não identificou indícios de prática anticoncorrencial do iFood no mercado de benefícios. Juntas, iFood Benefícios e Caju teriam 3 milhões de usuários e 135 mil empresas clientes (Brazil Journal e Startups).\n\nPra quem constrói: startup que vende pra RH compete com gigante que já tem a base do usuário. Quando o comprador é um ecossistema, o regulador vira parte do jogo.\n\nPra quem o Cade deve olhar mais: o preço do mercado hoje ou a escala de amanhã? Comenta aí.\n\nSiga @rodada.tech para a rodada diária de IA, startups e tecnologia.\n\nFonte: NeoFeed (23/12/2026), Brazil Journal e Startups (20/10/2026)\nFoto: Reprodução/NeoFeed; prints: Reprodução/NeoFeed e Startups\n\n#startups #startupsbrasileiras #ifood #caju #cade #aquisicao #beneficios #fintech #hrtech #ecossistemabrasileiro #tecnologia",
+  "checagem": {
+    "verdadeira": "NeoFeed 23/12/2026 (https://neofeed.com.br/negocios/dona-da-ticket-reforca-ofensiva-no-cade-contra-compra-da-caju-pelo-ifood/): petição de 34 páginas da Edenred no Cade em 22/12, pedido de reprovação ou spin-off, ABBT com manifestação semelhante, resposta do iFood. Compra da Caju confirmada por Brazil Journal 20/10/2026 (https://braziljournal.com/ifood-paga-r-1-bilhao-pela-caju-e-dobra-a-aposta-em-beneficios): sem preço oficial, cerca de R$ 1 bilhão segundo fonte; 3 milhões de usuários e 135 mil empresas combinados. Valor 'mais de R$ 1,2 bilhão' é do NeoFeed (outubro). Ressalva: a petição foi encontrada em um único veículo (NeoFeed); não é acusação de crime, é manifestação em processo regulatório, atribuída à Edenred. Matéria de 23/12, fora das 24h por causa do recesso de Natal. Startups 20/10/2026 (https://startups.com.br/negocios/ma/ifood-compra-caju-e-acirra-competicao-no-mercado-de-beneficios/): 135 mil empresas e mais de 3 milhões de usuários combinados, mais de R$ 1 bilhão segundo fontes, aguarda Cade e Banco Central.",
+    "numero_central_conferido": true,
+    "relevancia": 8
+  },
+  "reel": {
+    "horario": "19:00",
+    "trial": true
+  }
+}
